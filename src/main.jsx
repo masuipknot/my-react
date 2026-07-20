@@ -8,3 +8,10 @@ createRoot(document.getElementById('root')).render(
     <App />
   </StrictMode>,
 )
+
+// const root = createRoot(document.getElementById('root'));
+// setInterval(() => {
+//     root.render(
+//       <p>現在時刻：{(new Date()).toLocaleString()}</p>
+//     );
+//   }, 1000);
